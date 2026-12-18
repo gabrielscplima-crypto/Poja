@@ -1,0 +1,6 @@
+{
+  "name": "BLOX STORE",
+  "description": "Loja virtual de contas Level Max, frutas míticas, raça V4 e gamepasses com entrega automática via PIX.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
